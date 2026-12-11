@@ -8,7 +8,7 @@ import java.time.DateTimeException;
 import java.time.LocalDate;
 import java.util.List;
 
-//Använd get och set metoder istället för toString
+
 public class Main {
     static void main() throws InterruptedException {
         boolean start = true;
